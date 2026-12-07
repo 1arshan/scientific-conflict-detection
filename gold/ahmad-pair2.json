@@ -1,0 +1,21 @@
+{
+  "pair_id": "ahmad-pair2",
+  "domain": "computer science (robotics, embodied AI, object-goal navigation)",
+  "paper_a": {
+    "title": "Habitat-Web: Learning Embodied Object-Search Strategies from Human Demonstrations at Scale",
+    "authors": "Ram Ramrakhya, Eric Undersander, Dhruv Batra, Abhishek Das",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2204.03514"
+  },
+  "paper_b": {
+    "title": "Navigating to Objects in the Real World",
+    "authors": "Theophile Gervet, Soumith Chintala, Dhruv Batra, Jitendra Malik, Devendra Singh Chaplot",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2212.00922"
+  },
+  "conflicting_claim": "Whether end-to-end learned policies are effective for object-goal navigation: Paper A shows that imitation learning from large-scale human demonstrations is effective in simulation (outperforming RL), while Paper B finds that a Habitat-Web-style end-to-end policy drops from 77% success in simulation to 23% on real robots, whereas modular learning reaches 90%.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract (PDF p. 1) and Section 6.1, Figure 4c results table (p. 6) with text on p. 7: IL with 70k human demonstrations reaches 27.8% success and 9.9% SPL on ObjectNav (MP3D val, simulation), 3.3% better success than the RL agent Red Rabbit. Section 8 Conclusion (p. 9): compelling case for large-scale imitation learning.",
+  "evidence_b": "Abstract (p. 1) and Figure 3 (p. 8): end-to-end 77% (sim) to 23% (real) vs modular about 90% across six real homes. Table 1 (p. 10): sim vs real on the same episodes; end-to-end ablations with low sim-to-real correlation. Section 4.3 (p. 19-20): Habitat-Web is chosen as the representative end-to-end policy (architecture kept, components swapped in an ablation).",
+  "explanation": "Paper A evaluates end-to-end policies only in simulation and concludes they are a promising approach. Paper B re-tests a Habitat-Web-style end-to-end policy on a physical robot in real homes and finds a large sim-to-real drop caused by the image domain gap, while modular approaches transfer well. The disagreement comes from the evaluation setting (simulation vs real world), not from a measurement error: A's result holds in sim, but B shows it does not carry over to real robots."
+}

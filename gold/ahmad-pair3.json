@@ -1,0 +1,21 @@
+{
+  "pair_id": "ahmad-pair3",
+  "domain": "computer science (machine learning security, adversarial robustness)",
+  "paper_a": {
+    "title": "Thermometer Encoding: One Hot Way To Resist Adversarial Examples",
+    "authors": "Jacob Buckman, Aurko Roy, Colin Raffel, Ian Goodfellow",
+    "year": 2018,
+    "doi_or_url": "https://research.google/pubs/thermometer-encoding-one-hot-way-to-resist-adversarial-examples/"
+  },
+  "paper_b": {
+    "title": "Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples",
+    "authors": "Anish Athalye, Nicholas Carlini, David Wagner",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1802.00420v4"
+  },
+  "conflicting_claim": "Whether thermometer encoding makes neural networks robust to white-box adversarial examples: Paper A reports that it significantly increases robustness (79.16% accuracy on CIFAR-10 under its strongest white-box attack), while Paper B shows that under the same threat model an adaptive attack (BPDA) reduces the adversarially trained model to 30% accuracy and the non-adversarially-trained one to about 0-1%.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract (PDF p. 1) and Table 4 (p. 7): on CIFAR-10, adversarially trained thermometer encoding reaches 79.16% accuracy under PGD/LS-PGA (clean 89.88%, FGSM 80.96%); threat model l_inf, eps = 0.031 with 7 attack steps (p. 6); attack described in Section 3 (p. 5-6).",
+  "evidence_b": "Section 5.2.1 Thermometer encoding (PDF p. 5-6): the 80% claim at eps = 0.031 is reproduced against LS-PGA, but the BPDA attack reduces accuracy to 30%; without adversarial training the attack gets 1% accuracy at eps = 0.015 and 0% at eps = 0.031; Figure 1 (p. 6) shows thermometer encoding provides limited value. Abstract (p. 1): 7 of 9 ICLR 2018 defenses rely on obfuscated gradients.",
+  "explanation": "Paper A evaluates thermometer encoding against attacks it designed for discretized inputs (LS-PGA) and concludes it is robust. Paper B attacks the same defense in the same l_inf threat model with BPDA, which approximates the non-differentiable encoding in the backward pass, and finds that the defense only appeared robust because of gradient shattering (obfuscated gradients). The two papers report directly opposite robustness results for the same defense under the same threat model: A's evaluation was too weak, B's stronger adaptive attack breaks it."
+}

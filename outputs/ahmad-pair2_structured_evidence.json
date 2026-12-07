@@ -1,0 +1,14 @@
+{
+  "pair_id": "ahmad-pair2",
+  "strategy": "structured_evidence",
+  "model": "gemini-3.6-flash",
+  "prediction": {
+    "paper_a_claim": "Large-scale imitation learning (IL) from human demonstrations is highly effective for visual search and object navigation tasks in simulation, significantly outperforming reinforcement learning (RL).",
+    "paper_b_claim": "End-to-end learning approaches fail to transfer effectively to real-world visual navigation due to a large image domain gap, whereas modular learning approaches achieve high real-world success.",
+    "shared_question": "How effective are end-to-end learning-based approaches for visual semantic navigation to objects in novel environments?",
+    "conflicting_claim": "The papers disagree on whether end-to-end learning is a viable and effective paradigm for visual semantic navigation.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A evaluates end-to-end imitation learning purely within a simulation environment (Habitat) and finds it highly successful compared to RL. Paper B tests methods on physical robots in real-world environments and finds that end-to-end learning degrades severely when transferred from simulation to reality, while modular learning succeeds. Both conclusions are internally valid within their respective evaluation scopes (simulation-only vs. real-world deployment)."
+  },
+  "raw": "{\n  \"paper_a_claim\": \"Large-scale imitation learning (IL) from human demonstrations is highly effective for visual search and object navigation tasks in simulation, significantly outperforming reinforcement learning (RL).\",\n  \"paper_b_claim\": \"End-to-end learning approaches fail to transfer effectively to real-world visual navigation due to a large image domain gap, whereas modular learning approaches achieve high real-world success.\",\n  \"shared_question\": \"How effective are end-to-end learning-based approaches for visual semantic navigation to objects in novel environments?\",\n  \"conflicting_claim\": \"The papers disagree on whether end-to-end learning is a viable and effective paradigm for visual semantic navigation.\",\n  \"conflict_type\": \"definition_scope_mismatch\",\n  \"explanation\": \"Paper A evaluates end-to-end imitation learning purely within a simulation environment (Habitat) and finds it highly successful compared to RL. Paper B tests methods on physical robots in real-world environments and finds that end-to-end learning degrades severely when transferred from simulation to reality, while modular learning succeeds. Both conclusions are internally valid within their respective evaluation scopes (simulation-only vs. real-world deployment).\"\n}"
+}

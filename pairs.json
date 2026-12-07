@@ -1,0 +1,11 @@
+{
+  "ahmad-pair1": {"pdf_a": "1a_sadasivan.pdf", "pdf_b": "1b_chakraborty.pdf",
+    "a": {"start": "Abstract", "end": "1\\s+Introduction"},
+    "b": {"start": "Abstract", "end": "1\\s+Introduction"}},
+  "ahmad-pair2": {"pdf_a": "2a_habitat-web.pdf", "pdf_b": "2b_gervet.pdf",
+    "a": {"start": "Abstract", "end": "1\\.\\s+Introduction"},
+    "b": {"start": "Semantic navigation is necessary", "end": "Introduction"}},
+  "ahmad-pair3": {"pdf_a": "3a_buckman.pdf", "pdf_b": "3b_athalye.pdf",
+    "a": {"start": "A\\s?BSTRACT", "end": "1\\s+I\\s?NTRODUCTION"},
+    "b": {"start": "Abstract", "end": "1\\.\\s+Introduction"}}
+}

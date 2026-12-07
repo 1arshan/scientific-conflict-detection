@@ -1,0 +1,21 @@
+{
+  "pair_id": "ahmad-pair1",
+  "domain": "computer science (NLP, AI-generated text detection)",
+  "paper_a": {
+    "title": "Can AI-Generated Text be Reliably Detected?",
+    "authors": "Vinu Sankar Sadasivan, Aounon Kumar, Sriram Balasubramanian, Wenxiao Wang, Soheil Feizi",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2303.11156v2"
+  },
+  "paper_b": {
+    "title": "On the Possibilities of AI-Generated Text Detection",
+    "authors": "Souradip Chakraborty, Amrit Singh Bedi, Sicheng Zhu, Bang An, Dinesh Manocha, Furong Huang",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.04736v3"
+  },
+  "conflicting_claim": "Whether AI-generated text can be reliably detected when machine and human text distributions are close: Paper A says the best possible detector approaches random guessing, Paper B says detection remains achievable given enough samples or longer text.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 3 (PDF p. 12), Theorem 1: AUROC(D) <= 1/2 + TV(M,H) - TV(M,H)^2/2 for any detector; text notes AUROC >= 0.9 needs TV > 0.5 and TV <= 0.2 gives AUROC < 0.7 (Figure 7, p. 11). Section 2: paraphrasing attacks break watermark, neural, zero-shot and retrieval detectors.",
+  "evidence_b": "Section 1, Figure 1 (PDF p. 2): Paper A's bound gives AUROC 0.6 at TV = 0.1, but AUROC rises towards 1 as the number of samples n grows. Section 3.2, Proposition 1: bound uses TV(m^n, h^n), which increases exponentially with n; Section 4 experiments show detection improving with samples / sequence length.",
+  "explanation": "Both papers use the same type of total-variation bound and are mathematically consistent. They differ in scope: Paper A analyses detection from a single text sample, where a small TV distance means near-random performance. Paper B analyses n samples (or longer sequences), where the TV distance between product distributions tends to 1, so detection becomes possible. The opposite conclusions come from different assumptions about how much text the detector sees, not from contradictory mathematics."
+}

@@ -1,0 +1,7 @@
+pair_id,strategy,gold_type,pred_type,type_correct,claim_correct,explanation_score,notes,judge_claim,judge_expl,judge_reason
+ahmad-pair1,structured_evidence,definition_scope_mismatch,contradictory_results,no,yes,3,Mentions B sample-size need but does not reconcile the papers,,,
+ahmad-pair1,zero_shot,definition_scope_mismatch,contradictory_results,no,yes,3,Impossible vs achievable framing; misses single-sample vs n-sample scope,,,
+ahmad-pair2,structured_evidence,methodological_disagreement,definition_scope_mismatch,no,yes,4,Reasoning matches gold (both valid in own scope); only label differs,,,
+ahmad-pair2,zero_shot,methodological_disagreement,methodological_disagreement,yes,yes,4,Sim vs real and domain gap correct; omits modular 90% vs end-to-end 23%,,,
+ahmad-pair3,structured_evidence,contradictory_results,methodological_disagreement,no,no,3,"Claim restates A side, generalised to all defenses; explanation correct",,,
+ahmad-pair3,zero_shot,contradictory_results,contradictory_results,yes,yes,4,Obfuscated gradients correct; omits BPDA and numbers; names thermometer encoding though B abstract does not (memory),,,

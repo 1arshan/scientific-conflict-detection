@@ -1,0 +1,11 @@
+{
+  "pair_id": "ahmad-pair2",
+  "strategy": "zero_shot",
+  "model": "gemini-3.6-flash",
+  "prediction": {
+    "conflicting_claim": "The papers disagree on the effectiveness and real-world viability of end-to-end learning models for semantic robot navigation.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A evaluates imitation learning exclusively within a simulated environment (Habitat), concluding that end-to-end IL is highly effective and superior for semantic navigation tasks. In contrast, Paper B evaluates navigation policies on physical robots in real-world homes and discovers that end-to-end learning fails to transfer effectively due to an image domain gap between simulation and reality. The conflicting conclusions arise because Paper A relies solely on simulation metrics, whereas Paper B measures real-world transfer performance."
+  },
+  "raw": "{\"conflicting_claim\": \"The papers disagree on the effectiveness and real-world viability of end-to-end learning models for semantic robot navigation.\",\n \"conflict_type\": \"methodological_disagreement\",\n \"explanation\": \"Paper A evaluates imitation learning exclusively within a simulated environment (Habitat), concluding that end-to-end IL is highly effective and superior for semantic navigation tasks. In contrast, Paper B evaluates navigation policies on physical robots in real-world homes and discovers that end-to-end learning fails to transfer effectively due to an image domain gap between simulation and reality. The conflicting conclusions arise because Paper A relies solely on simulation metrics, whereas Paper B measures real-world transfer performance.\"}"
+}
