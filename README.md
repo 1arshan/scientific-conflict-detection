@@ -39,14 +39,17 @@ python src/evaluate.py            # prints the markdown comparison table
 `python src/evaluate.py --judge` adds an LLM-judge suggestion in the `judge_*` columns; the manual
 columns are the ones that count.
 
-## Paper PDFs
-The PDFs are not stored in this repository. Download them into `papers/` with these names:
-`1a_sadasivan.pdf`, `1b_chakraborty.pdf`, `2a_habitat-web.pdf`, `2b_gervet.pdf`, `3a_buckman.pdf`, `3b_athalye.pdf`
-(links are in the paper-pair table above and in `gold/*.json`).
+## Where the files are
+- **Paper PDFs:** `papers/` (six files: `1a_sadasivan.pdf`, `1b_chakraborty.pdf`, `2a_habitat-web.pdf`,
+  `2b_gervet.pdf`, `3a_buckman.pdf`, `3b_athalye.pdf`). They are submitted together with the assignment
+  and are git-ignored, so a fresh clone does not contain them. To re-create the folder, download the
+  papers from the links in the table above (or in `gold/*.json`) into `papers/` with these names.
+- **Gold-label JSON:** `gold/` (`ahmad-pair1.json`, `ahmad-pair2.json`, `ahmad-pair3.json`), committed in
+  this repository.
 
 ## Layout
 ```
-papers/            the six PDFs, NOT committed (see 'Paper PDFs' below); abstracts are read from here
+papers/            the six paper PDFs (git-ignored, see 'Where the files are'); abstracts are read from here
 gold/              gold-label JSON, one per pair
 data/abstracts/    extracted abstracts (inputs to the LLM)
 src/               extract_abstracts.py, prompts.py, llm.py, run_experiments.py, evaluate.py
